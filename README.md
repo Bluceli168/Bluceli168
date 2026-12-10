@@ -1,7 +1,7 @@
 
 # Bluce Li
 
-### Data Analytics | Business Intelligence | Business Analytics
+### Data Analytics | Business Intelligence | Business Analytics | Reporting
 
 Welcome to my professional portfolio.
 
@@ -13,4 +13,4 @@ My portfolio demonstrates practical experience in data cleaning, data modelling,
 
 ## Professional Portfolio
 
-**[🏅 Certifications](https://github.com/Bluceli168/Certifications)** · **[🤖 AI enhanced Projects](https://github.com/Bluceli168/AI-enhanced-Projects)** · <a href="https://github.com/Bluceli168/Power-BI"><img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/PNG/Power-BI.png" width="18" alt="Power BI"> <strong>Power BI</strong></a> · <a href="https://github.com/Bluceli168/Tableau"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tableau/tableau-original.svg" width="18" alt="Tableau"> <strong>Tableau</strong></a> · **[🗄️ SQL](https://github.com/Bluceli168/SQL)** · **[🐍 Python](https://github.com/Bluceli168/Python)** · **[📁 Projects before 2026](https://github.com/Bluceli168/Projects-before-2026)** · **[📚 Others](https://github.com/Bluceli168/Others)**
+**[🏅 Certifications](https://github.com/Bluceli168/Certifications)**·**[🤖 AI enhanced Projects](https://github.com/Bluceli168/AI-enhanced-Projects)**·<a href="https://github.com/Bluceli168/Power-BI"><img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/PNG/Power-BI.png" height="14" alt=""> <strong>Power BI</strong></a>·<a href="https://github.com/Bluceli168/Tableau"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tableau.svg" height="14" alt=""> <strong>Tableau</strong></a>·**[🗄️ SQL](https://github.com/Bluceli168/SQL)**·**[🐍 Python](https://github.com/Bluceli168/Python)**·**[📁 Projects before 2026](https://github.com/Bluceli168/Projects-before-2026)**·**[📚 Others](https://github.com/Bluceli168/Others)**
